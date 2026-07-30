@@ -32,7 +32,6 @@ Built from ~25,000 historical international matches (2000–present), each match
 
 Cross-validated accuracy of ~59% on 3-class prediction (vs. ~33% random baseline, ~48% majority-class baseline) — modest but expected given the inherent unpredictability of football, and consistent with published benchmarks for similar feature sets. The Monte Carlo simulation output a full ranked probability table over all 48 qualified teams (see notebook output).
 
-*(Optional: add a screenshot/plot of the final Monte-Carlo win-probability bar chart here for visual impact.)*
 
 ## Repository structure
 
@@ -48,7 +47,7 @@ wc-prediction-model/
 
 ## Data
 
-The dataset (`results.csv`) is the ["International football results from 1872 to 2025"](https://www.kaggle.com/datasets/martj42/international-football-results-from-1872-to-2017) dataset (Kaggle), containing every international match with date, teams, scores, tournament, and venue. Not included in this repo (see `data/README.md`) — download it from Kaggle and place it at `data/results.csv` to reproduce the notebook.
+The dataset (`results.csv`) is the ["International football results from 1872 to 2025"](https://www.kaggle.com/datasets/martj42/international-football-results-from-1872-to-2017) dataset (Kaggle), containing every international match with date, teams, scores, tournament, and venue. Not included in this repo (see `data/README.md`) 
 
 ## How to run
 
